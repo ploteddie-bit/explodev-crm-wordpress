@@ -63,6 +63,7 @@ class ExploDev_CRM_Admin {
 		} else {
 			$status = 'success';
 			$total  = isset( $res['stats']['total_prospects'] ) ? (int) $res['stats']['total_prospects'] : 0;
+			/* translators: %d: total number of prospects in the ExploDev CRM workspace. */
 			$msg    = sprintf( __( 'Connected to ExploDev CRM API v1 (%d prospects).', 'explodev-crm' ), $total );
 		}
 
