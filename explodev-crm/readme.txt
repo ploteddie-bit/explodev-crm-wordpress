@@ -1,5 +1,5 @@
 === ExploDev CRM ===
-Contributors: explodev
+Contributors: eddieplot
 Tags: crm, leads, woocommerce, contact-form-7, gdpr
 Requires at least: 6.0
 Tested up to: 6.7

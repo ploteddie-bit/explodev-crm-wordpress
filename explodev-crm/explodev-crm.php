@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name: ExploDev CRM
- * Plugin URI: https://explodev.dev
+ * Plugin URI: https://github.com/ploteddie-bit/explodev-crm-wordpress
  * Description: Connect WordPress forms (Contact Form 7, WPForms, Elementor, built-in shortcode) and WooCommerce orders to ExploDev CRM (Swiss-hosted, GDPR-first).
  * Version: 1.0.0
  * Author: DELTOPIDE S.L.
